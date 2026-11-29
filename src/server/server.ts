@@ -38,7 +38,7 @@ import {
   validateEmailAddress,
   validatePhoneNumber,
   validateTxId,
-} from './src/utils/investment.ts';
+} from '../utils/investment.ts
 import { formatActivityLogsCsv } from './src/utils/csv.ts';
 import type {
   ActivationRequest,
