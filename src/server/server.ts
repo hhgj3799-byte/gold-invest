@@ -21,7 +21,7 @@ import {
   verifyPassword,
   verifySessionToken,
   type TokenPayload,
-} from './server/auth.ts';
+} from './auth.ts';
 import {
   DEFAULT_DURATION_DAYS,
   MAX_PLAN_AMOUNT_USD,
