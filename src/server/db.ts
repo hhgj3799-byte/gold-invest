@@ -8,7 +8,7 @@ import type {
   DepositGuideStep,
   PlatformSettings,
   SupportedAsset,
-} from '../src/types/platform.ts';
+} from '../types/platform.ts';
 import {
   DEFAULT_DURATION_DAYS,
   calculatePlanExpiryIso,
@@ -16,7 +16,7 @@ import {
   isPlanExpired,
   roundUsd,
   sanitizeDurationDays,
-} from '../src/utils/investment.ts';
+} from '../utils/investment.ts';
 
 const DATA_DIR = path.resolve(process.cwd(), 'data');
 if (!fs.existsSync(DATA_DIR)) {
