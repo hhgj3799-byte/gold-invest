@@ -10,7 +10,7 @@ import {
   initDatabase,
   queryActivityLogs,
   recordActivityLog,
-} from './db.js';
+} from './db.ts';
 import {
   decryptRecoverablePassword,
   encryptRecoverablePassword,
